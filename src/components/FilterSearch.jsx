@@ -3,15 +3,9 @@ import useGetData from '../hooks/getData';
 
 
 function FilterSearch() {
-
-    const { loading, data, error } = useGetData();
-
-    console.log(data);
-
-
     return (
-        <div>
-            
+        <div className='p-5 border-1 m-2'>
+            For FIlter
         </div>
     )
 }
