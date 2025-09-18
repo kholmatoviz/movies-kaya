@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@layer base {
+  #root {
+    @apply min-h-screen flex flex-col;
+  }
+
+  *,
+  *::after,
+  *::before {
+    @apply box-border
+  }
+}
