@@ -7,13 +7,11 @@ function Cards() {
     const { data, error, loading } = useGetData()
 
     return (
-        <div>
+        <div className='grid lg:grid-cols-4 md:grid-cols-2 gap-5 p-5'>
             {
-                data && data.map((item) => {
-                    return <div key={item.id}>
-                        <Card item={item}/>
-                    </div>
-                })
+                data && data.map((item) => (
+                    <div key={item.id}><Card item={item} /></div>
+                ))
             }
         </div>
     )
